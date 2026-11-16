@@ -1,4 +1,4 @@
- # ひか行政書士事務所
+ # 行政書士事務所
 
  ## DEMO
 🔗[ひか行政書士事務所](https://hikarudoll.xsrv.jp/gyouseisyoshi/)  

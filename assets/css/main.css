@@ -74,16 +74,21 @@ index.html
 -------------------------- */
 /* mainvisual */
 .mainvisual {
+  position: relative;
+  height: 72vh;
+  width: 98%;
   top: 70px;
   margin: var(--space-xxs);
   padding: var(--space-xxs);
   border: 2px solid var(--color-accent);
-  position: relative;
-  height: 72vh;
   margin-bottom: var(--space-s);
   .image {
+    height: 99%;
+    padding: 3px;
+    overflow: hidden;
     & img {
-      height: 70vh;
+      width: 100%;
+      height: auto;
     }
   }
   .catchphrase {
@@ -288,7 +293,7 @@ Formzuのフォームを挿入するため基本的にデザインは変更不�
 ------------------------ */
 /* intersection observer が発火しないように */
 .contact-form {
-  height: 120vh;
+  height: 160vh;
 }
 /* -----------------------
 thanks.html/404.html

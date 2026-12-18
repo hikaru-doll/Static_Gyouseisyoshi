@@ -2,7 +2,7 @@
 <html lang="ja">
   <head>
     <meta charset="UTF-8" />
-    <meta name="robots" content="noindex, nofollow" />
+    <!-- <meta name="robots" content="noindex, nofollow" /> -->
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>ひか行政書士事務所｜デモサイト</title>
     <meta
@@ -43,7 +43,7 @@
   </head>
   <body>
     <!-- header　-->
-    <header class="header flex">
+    <header class="header">
       <h1 class="logo">ひか行政書士事務所</h1>
       <button
         class="ham"
@@ -71,6 +71,24 @@
     <!-- mainvisual -->
     <div class="mainvisual wrapper">
       <div class="image">
+        <picture>
+          <source
+            srcset="assets/img/mainvisual_img.webp"
+            media="(min-width: 660px)"
+            width="1920"
+            height="1281"
+          />
+          <!-- PCサイズ -->
+          <img
+            src="assets/img/mainvisual_img-sp.webp"
+            alt="書類を書く行政書士"
+            width="960"
+            height="1280"
+            fetchpriority="high"
+          />
+          <!-- モバイルサイズ -->
+        </picture>
+
         <img src="assets/img/mainvisual_img.webp" alt="字を書いている人" />
       </div>
       <p class="catchphrase">
